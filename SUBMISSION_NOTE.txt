@@ -1,0 +1,9 @@
+Title: Build an Anomaly Detector with Hidden Markov Models
+Suggested repository name: HMM-Anomaly-Detector
+Description: Real-time industrial sensor anomaly detection using Gaussian HMMs, BIC-based state selection and sliding-window likelihood scoring.
+
+Run:
+1. pip install -r requirements.txt
+2. python scripts/generate_data.py
+3. python -m src.run_pipeline
+4. pytest -q
